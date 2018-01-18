@@ -1,4 +1,4 @@
-Welcome to the YieldBuddy wiki!
+# Welcome to the YieldBuddy wiki!
 
 ![](https://github.com/cinosh07/45Farms-YieldBuddy-Merged/raw/dev/Images%20and%20Screenshots/Yield-Buddy%20Screen%20Shot.png)
 
